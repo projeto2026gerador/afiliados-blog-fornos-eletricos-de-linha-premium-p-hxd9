@@ -2,7 +2,7 @@
 title: "Como Escolher Fornos Elétricos de Linha Premium para Uso Diário melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Fornos Elétricos de Linha Premium para Uso Diário melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-fornos-eletricos-de-linha-premium-para-uso-diario-melhores-marcas-.jpg"
+heroImage: "https://images.pexels.com/photos/5908219/pexels-photo-5908219.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fogões elétricos"
   - "escolhendo um bom forno"

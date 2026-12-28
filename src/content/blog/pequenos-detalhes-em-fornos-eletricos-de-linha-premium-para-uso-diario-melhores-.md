@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Fornos Elétricos de Linha Premium para Uso Diário melhores marcas Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Fornos Elétricos de Linha Premium para Uso Diário melhores marcas Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-fornos-eletricos-de-linha-premium-para-uso-diario-melhores-.jpg"
+heroImage: "https://images.pexels.com/photos/35654987/pexels-photo-35654987.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos"
   - "marcas de fornos"

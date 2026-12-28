@@ -2,7 +2,7 @@
 title: "Os 4 Melhores Modelos de Fornos Elétricos de Linha Premium para Uso Diário melhores marcas com Ótimo Custo-Benefício"
 description: "Os 4 Melhores Modelos de Fornos Elétricos de Linha Premium para Uso Diário melhores marcas com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-4-melhores-modelos-de-fornos-eletricos-de-linha-premium-para-uso-diario-melho.jpg"
+heroImage: "https://images.pexels.com/photos/8180067/pexels-photo-8180067.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "linha premium"

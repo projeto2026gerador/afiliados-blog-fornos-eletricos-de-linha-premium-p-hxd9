@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 12 Opções de Fornos Elétricos de Linha Premium para Uso Diário melhores marcas Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 12 Opções de Fornos Elétricos de Linha Premium para Uso Diário melhores marcas Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-12-opcoes-de-fornos-eletricos-de-linha-premium-para-uso-.jpg"
+heroImage: "https://images.pexels.com/photos/8082207/pexels-photo-8082207.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos"
   - "cozinhar em casa"

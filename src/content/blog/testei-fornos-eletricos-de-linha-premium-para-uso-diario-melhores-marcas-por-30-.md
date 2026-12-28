@@ -2,7 +2,7 @@
 title: "Testei Fornos Elétricos de Linha Premium para Uso Diário melhores marcas por 30 Dias: O Que Realmente Importa"
 description: "Descubra as melhores marcas e modelos de fornos elétricos de linha premium para uso diário. Testamos por 30 dias e revelamos os critérios práticos para escolher o melhor."
 pubDate: "2026-12-28"
-heroImage: "/images/testei-fornos-eletricos-de-linha-premium-para-uso-diario-melhores-marcas-por-30-.jpg"
+heroImage: "https://images.pexels.com/photos/7525215/pexels-photo-7525215.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico"
   - "Cozinha Moderna"
