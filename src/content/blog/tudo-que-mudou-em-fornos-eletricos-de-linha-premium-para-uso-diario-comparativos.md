@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Fornos Elétricos de Linha Premium para Uso Diário comparativos Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Fornos Elétricos de Linha Premium para Uso Diário comparativos Nos Últimos Meses [2026]"
 pubDate: "2026-12-28"
-heroImage: "/images/tudo-que-mudou-em-fornos-eletricos-de-linha-premium-para-uso-diario-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/213162/pexels-photo-213162.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos"
   - "cozinha premium"

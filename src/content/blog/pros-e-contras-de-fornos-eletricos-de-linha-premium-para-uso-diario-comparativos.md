@@ -2,7 +2,7 @@
 title: "Prós e Contras de Fornos Elétricos de Linha Premium para Uso Diário comparativos: A Verdade Sem Enrolação"
 description: "Prós e Contras de Fornos Elétricos de Linha Premium para Uso Diário comparativos: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-fornos-eletricos-de-linha-premium-para-uso-diario-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/36967098/pexels-photo-36967098.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos de linha premium"
   - "comparativo econômico vs. premium"

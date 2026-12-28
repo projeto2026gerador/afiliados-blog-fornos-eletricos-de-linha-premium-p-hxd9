@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 9 Opções de Fornos Elétricos de Linha Premium para Uso Diário comparativos Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 9 Opções de Fornos Elétricos de Linha Premium para Uso Diário comparativos Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-9-opcoes-de-fornos-eletricos-de-linha-premium-para-uso-d.jpg"
+heroImage: "https://images.pexels.com/photos/41618254/pexels-photo-41618254.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "custo-benefício"

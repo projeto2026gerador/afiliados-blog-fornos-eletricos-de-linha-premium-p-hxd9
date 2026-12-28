@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Fornos Elétricos de Linha Premium para Uso Diário comparativos Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Fornos Elétricos de Linha Premium para Uso Diário comparativos Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-28"
-heroImage: "/images/veredito-final-qual-fornos-eletricos-de-linha-premium-para-uso-diario-comparativ.jpg"
+heroImage: "https://images.pexels.com/photos/6264414/pexels-photo-6264414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico premium"
   - "linha de cozinha"

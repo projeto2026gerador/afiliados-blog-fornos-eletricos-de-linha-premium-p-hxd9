@@ -2,7 +2,7 @@
 title: "Tendências de Fornos Elétricos de Linha Premium para Uso Diário comparativos em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Fornos Elétricos de Linha Premium para Uso Diário comparativos em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-fornos-eletricos-de-linha-premium-para-uso-diario-comparativos-em-.jpg"
+heroImage: "https://images.pexels.com/photos/35736766/pexels-photo-35736766.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Fornos Elétricos Premium 2026"
   - "Tendências de Cozinha"

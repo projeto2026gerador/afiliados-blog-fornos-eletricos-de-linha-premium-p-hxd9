@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Fornos Elétricos de Linha Premium para Uso Diário comparativos na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Fornos Elétricos de Linha Premium para Uso Diário comparativos na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-fornos-eletricos-de-linha-premium-para-uso-diario-compa.jpg"
+heroImage: "https://images.pexels.com/photos/5908219/pexels-photo-5908219.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos premium"
   - "cozinhar melhor"

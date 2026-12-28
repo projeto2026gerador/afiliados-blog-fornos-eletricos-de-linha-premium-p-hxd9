@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Fornos Elétricos de Linha Premium para Uso Diário comparativos por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Fornos Elétricos de Linha Premium para Uso Diário comparativos por Muito Mais Tempo"
 pubDate: "2026-12-28"
-heroImage: "/images/dicas-praticas-para-aproveitar-fornos-eletricos-de-linha-premium-para-uso-diario.jpg"
+heroImage: "https://images.pexels.com/photos/41416655/pexels-photo-41416655.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "manutenção doméstica"
