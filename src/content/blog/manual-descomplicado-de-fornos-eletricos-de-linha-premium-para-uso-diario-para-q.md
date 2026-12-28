@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Fornos Elétricos de Linha Premium para Uso Diário para Quem Tem Pressa"
 description: "Manual Descomplicado de Fornos Elétricos de Linha Premium para Uso Diário para Quem Tem Pressa"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-fornos-eletricos-de-linha-premium-para-uso-diario-para-q.jpg"
+heroImage: "https://images.pexels.com/photos/7525215/pexels-photo-7525215.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "linha premium"

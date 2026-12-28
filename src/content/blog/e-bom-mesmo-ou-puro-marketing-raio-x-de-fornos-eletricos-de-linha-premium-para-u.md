@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Fornos Elétricos de Linha Premium para Uso Diário"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Fornos Elétricos de Linha Premium para Uso Diário"
 pubDate: "2026-12-28"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-fornos-eletricos-de-linha-premium-para-u.jpg"
+heroImage: "https://images.pexels.com/photos/3850347/pexels-photo-3850347.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico Premium"
   - "Decisão de Compra Fornos Elétricos"

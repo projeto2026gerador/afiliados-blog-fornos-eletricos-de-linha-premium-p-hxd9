@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Fornos Elétricos de Linha Premium para Uso Diário: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Fornos Elétricos de Linha Premium para Uso Diário: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-fornos-eletricos-de-linha-premium-para-uso-diario-o-que-ningu.jpg"
+heroImage: "https://images.pexels.com/photos/8180073/pexels-photo-8180073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico premium"
   - "cozinhar em casa"

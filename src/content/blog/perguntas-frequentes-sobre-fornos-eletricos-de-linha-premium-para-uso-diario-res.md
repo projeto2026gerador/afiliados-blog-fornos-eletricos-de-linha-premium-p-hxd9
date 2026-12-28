@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Fornos Elétricos de Linha Premium para Uso Diário Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Fornos Elétricos de Linha Premium para Uso Diário Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-fornos-eletricos-de-linha-premium-para-uso-diario-res.jpg"
+heroImage: "https://images.pexels.com/photos/20257681/pexels-photo-20257681.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha"
   - "eletrônicos de casa"

@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Fornos Elétricos de Linha Premium para Uso Diário em 2026?"
 description: "Vale Esperar Promoção para Comprar Fornos Elétricos de Linha Premium para Uso Diário em 2026?"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-esperar-promocao-para-comprar-fornos-eletricos-de-linha-premium-para-uso-di.jpg"
+heroImage: "https://images.pexels.com/photos/6264428/pexels-photo-6264428.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos premium"
   - "melhores ofertas 2026"

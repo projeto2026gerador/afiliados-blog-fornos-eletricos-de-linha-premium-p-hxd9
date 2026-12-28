@@ -2,7 +2,7 @@
 title: "Prós e Contras de Fornos Elétricos de Linha Premium para Uso Diário: A Verdade Sem Enrolação"
 description: "Prós e Contras de Fornos Elétricos de Linha Premium para Uso Diário: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-fornos-eletricos-de-linha-premium-para-uso-diario-a-verdade-se.jpg"
+heroImage: "https://images.pexels.com/photos/8900106/pexels-photo-8900106.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico Premium"
   - "Bosch HBG 658 B2K"
