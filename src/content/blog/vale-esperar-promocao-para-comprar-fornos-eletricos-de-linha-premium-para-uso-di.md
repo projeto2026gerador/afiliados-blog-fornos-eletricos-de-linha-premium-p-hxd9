@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Fornos Elétricos de Linha Premium para Uso Diário erros comuns em 2026?"
 description: "Vale Esperar Promoção para Comprar Fornos Elétricos de Linha Premium para Uso Diário erros comuns em 2026?"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-esperar-promocao-para-comprar-fornos-eletricos-de-linha-premium-para-uso-di.jpg"
+heroImage: "https://images.pexels.com/photos/8289910/pexels-photo-8289910.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "cozinha premium"

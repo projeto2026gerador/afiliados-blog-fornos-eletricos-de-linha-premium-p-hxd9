@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Fornos Elétricos de Linha Premium para Uso Diário erros comuns na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Fornos Elétricos de Linha Premium para Uso Diário erros comuns na Prática — Veja o Veredito"
 pubDate: "2026-12-28"
-heroImage: "/images/review-completo-testamos-fornos-eletricos-de-linha-premium-para-uso-diario-erros.jpg"
+heroImage: "https://images.pexels.com/photos/7669752/pexels-photo-7669752.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fogo elétrico"
   - "fogão a gás"

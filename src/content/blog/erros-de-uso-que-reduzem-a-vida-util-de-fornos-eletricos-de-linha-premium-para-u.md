@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Fornos Elétricos de Linha Premium para Uso Diário erros comuns"
 description: "Erros de Uso que Reduzem a Vida Útil de Fornos Elétricos de Linha Premium para Uso Diário erros comuns"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-fornos-eletricos-de-linha-premium-para-u.jpg"
+heroImage: "https://images.pexels.com/photos/31597686/pexels-photo-31597686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "manutenção preventiva"

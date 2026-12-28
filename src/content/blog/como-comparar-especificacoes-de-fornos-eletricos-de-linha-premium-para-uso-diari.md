@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Fornos Elétricos de Linha Premium para Uso Diário erros comuns Sem Confusão"
 description: "Como Comparar Especificações de Fornos Elétricos de Linha Premium para Uso Diário erros comuns Sem Confusão"
 pubDate: "2026-12-28"
-heroImage: "/images/como-comparar-especificacoes-de-fornos-eletricos-de-linha-premium-para-uso-diari.jpg"
+heroImage: "https://images.pexels.com/photos/30918889/pexels-photo-30918889.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "especificações técnicas de forno"

@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Fornos Elétricos de Linha Premium para Uso Diário erros comuns: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Fornos Elétricos de Linha Premium para Uso Diário erros comuns: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-fornos-eletricos-de-linha-premium-para-uso-diario-erros-com.jpg"
+heroImage: "https://images.pexels.com/photos/15930071/pexels-photo-15930071.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "linha premium"
