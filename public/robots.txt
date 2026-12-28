@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afiliados-blog-fornos-eletricos-de-linha-premium-p-hxd9.pages.dev/sitemap-index.xml
