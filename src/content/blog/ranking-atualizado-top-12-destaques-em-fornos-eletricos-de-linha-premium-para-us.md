@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 12 Destaques em Fornos Elétricos de Linha Premium para Uso Diário dúvidas frequentes"
 description: "Ranking Atualizado: Top 12 Destaques em Fornos Elétricos de Linha Premium para Uso Diário dúvidas frequentes"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-12-destaques-em-fornos-eletricos-de-linha-premium-para-us.jpg"
+heroImage: "https://images.pexels.com/photos/5953589/pexels-photo-5953589.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico premium"
   - "Bosch HBG673GB0E"

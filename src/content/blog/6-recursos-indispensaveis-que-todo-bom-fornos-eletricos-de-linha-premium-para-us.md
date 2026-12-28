@@ -2,7 +2,7 @@
 title: "6 Recursos Indispensáveis que Todo Bom Fornos Elétricos de Linha Premium para Uso Diário dúvidas frequentes Precisa Ter"
 description: "6 Recursos Indispensáveis que Todo Bom Fornos Elétricos de Linha Premium para Uso Diário dúvidas frequentes Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/6-recursos-indispensaveis-que-todo-bom-fornos-eletricos-de-linha-premium-para-us.jpg"
+heroImage: "https://images.pexels.com/photos/7525215/pexels-photo-7525215.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "cozinha"

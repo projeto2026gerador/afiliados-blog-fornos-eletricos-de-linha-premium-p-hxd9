@@ -2,7 +2,7 @@
 title: "Testei Fornos Elétricos de Linha Premium para Uso Diário dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 description: "Testei Fornos Elétricos de Linha Premium para Uso Diário dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-fornos-eletricos-de-linha-premium-para-uso-diario-duvidas-frequentes-por-.jpg"
+heroImage: "https://images.pexels.com/photos/36967098/pexels-photo-36967098.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico premium"
   - "Kenwood KF6785X"

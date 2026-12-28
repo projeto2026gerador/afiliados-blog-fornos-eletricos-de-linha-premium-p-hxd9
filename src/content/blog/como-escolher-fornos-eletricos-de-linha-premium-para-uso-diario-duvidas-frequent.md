@@ -2,7 +2,7 @@
 title: "Como Escolher Fornos Elétricos de Linha Premium para Uso Diário dúvidas frequentes Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Fornos Elétricos de Linha Premium para Uso Diário dúvidas frequentes Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-fornos-eletricos-de-linha-premium-para-uso-diario-duvidas-frequent.jpg"
+heroImage: "https://images.pexels.com/photos/20257681/pexels-photo-20257681.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico"
   - "Cozinha Doméstica e Comercial"
