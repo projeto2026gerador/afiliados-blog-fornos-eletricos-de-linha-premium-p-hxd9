@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Fornos Elétricos de Linha Premium para Uso Diário vale a pena Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Fornos Elétricos de Linha Premium para Uso Diário vale a pena Comum de um Profissional"
 pubDate: "2026-12-28"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-fornos-eletricos-de-linha-premium-para-uso.jpg"
+heroImage: "https://images.pexels.com/photos/37340081/pexels-photo-37340081.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico Premium"
   - "Cozinha Profissional"

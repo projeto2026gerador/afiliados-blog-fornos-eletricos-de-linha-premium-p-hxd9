@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Fornos Elétricos de Linha Premium para Uso Diário vale a pena: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Fornos Elétricos de Linha Premium para Uso Diário vale a pena: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-fornos-eletricos-de-linha-premium-para-uso-diario-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/31597686/pexels-photo-31597686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fogão elétrico"
   - "fornos eletrônicos"

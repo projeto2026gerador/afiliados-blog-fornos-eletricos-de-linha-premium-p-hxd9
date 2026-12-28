@@ -2,7 +2,7 @@
 title: "Os 12 Melhores Modelos de Fornos Elétricos de Linha Premium para Uso Diário vale a pena com Ótimo Custo-Benefício"
 description: "Descubra os melhores fornos elétricos para uso diário que combinam qualidade premium e custo-benefício. Neste artigo completo, você encontrará uma lista detalhada de 12 modelos excelentes."
 pubDate: "2026-12-28"
-heroImage: "/images/os-12-melhores-modelos-de-fornos-eletricos-de-linha-premium-para-uso-diario-vale.jpg"
+heroImage: "https://images.pexels.com/photos/8180067/pexels-photo-8180067.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico"
   - "Melhores Marcas de Fogão"

@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Fornos Elétricos de Linha Premium para Uso Diário vale a pena? Descubra se Serve para Você"
 description: "Para Quem É Indicado Fornos Elétricos de Linha Premium para Uso Diário vale a pena? Descubra se Serve para Você"
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-fornos-eletricos-de-linha-premium-para-uso-diario-vale-a-pe.jpg"
+heroImage: "https://images.pexels.com/photos/36967098/pexels-photo-36967098.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico Premium"
   - "Cozinha Profissional"

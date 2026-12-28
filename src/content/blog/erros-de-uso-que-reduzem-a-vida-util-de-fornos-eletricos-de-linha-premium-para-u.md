@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Fornos Elétricos de Linha Premium para Uso Diário vale a pena"
 description: "Erros de Uso que Reduzem a Vida Útil de Fornos Elétricos de Linha Premium para Uso Diário vale a pena"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-fornos-eletricos-de-linha-premium-para-u.jpg"
+heroImage: "https://images.pexels.com/photos/7525215/pexels-photo-7525215.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fogão elétrico premium"
   - "dicas de manutenção"

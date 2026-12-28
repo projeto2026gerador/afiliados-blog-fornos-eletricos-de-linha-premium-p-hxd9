@@ -2,7 +2,7 @@
 title: "Testei Fornos Elétricos de Linha Premium para Uso Diário vale a pena por 30 Dias: O Que Realmente Importa"
 description: "Descubra os melhores fornos elétricos para uso diário após testes rigorosos de 30 dias. Entenda o que realmente importa antes de comprar."
 pubDate: "2026-12-28"
-heroImage: "/images/testei-fornos-eletricos-de-linha-premium-para-uso-diario-vale-a-pena-por-30-dias.jpg"
+heroImage: "https://images.pexels.com/photos/8180073/pexels-photo-8180073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico"
   - "Cozinha Inteligente"

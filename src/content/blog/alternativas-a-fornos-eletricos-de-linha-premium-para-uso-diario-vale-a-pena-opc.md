@@ -2,7 +2,7 @@
 title: "Alternativas a Fornos Elétricos de Linha Premium para Uso Diário vale a pena: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Fornos Elétricos de Linha Premium para Uso Diário vale a pena: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-fornos-eletricos-de-linha-premium-para-uso-diario-vale-a-pena-opc.jpg"
+heroImage: "https://images.pexels.com/photos/28670971/pexels-photo-28670971.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico Econômico"
   - "Alternativas a Fornos Premium"

@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Fornos Elétricos de Linha Premium para Uso Diário vale a pena Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Fornos Elétricos de Linha Premium para Uso Diário vale a pena Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-fornos-eletricos-de-linha-premium-para-uso-diario-vale-a-p.jpg"
+heroImage: "https://images.pexels.com/photos/6968558/pexels-photo-6968558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "compra de fornos"

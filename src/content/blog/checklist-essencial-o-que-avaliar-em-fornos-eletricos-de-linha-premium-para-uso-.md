@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Fornos Elétricos de Linha Premium para Uso Diário vale a pena Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Fornos Elétricos de Linha Premium para Uso Diário vale a pena Antes de Fechar Pedido"
 pubDate: "2026-12-28"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-fornos-eletricos-de-linha-premium-para-uso-.jpg"
+heroImage: "https://images.pexels.com/photos/31597686/pexels-photo-31597686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Fornos elétricos"
   - "cozinhar em casa"

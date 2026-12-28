@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Fornos Elétricos de Linha Premium para Uso Diário vale a pena que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Fornos Elétricos de Linha Premium para Uso Diário vale a pena que Você Precisa Saber"
 pubDate: "2026-12-28"
-heroImage: "/images/mitos-e-verdades-sobre-fornos-eletricos-de-linha-premium-para-uso-diario-vale-a-.jpg"
+heroImage: "https://images.pexels.com/photos/29226707/pexels-photo-29226707.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mitos"
   - "verdades"

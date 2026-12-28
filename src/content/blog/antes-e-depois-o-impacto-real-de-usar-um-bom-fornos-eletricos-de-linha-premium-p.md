@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Fornos Elétricos de Linha Premium para Uso Diário vale a pena"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Fornos Elétricos de Linha Premium para Uso Diário vale a pena"
 pubDate: "2026-12-28"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-fornos-eletricos-de-linha-premium-p.jpg"
+heroImage: "https://images.pexels.com/photos/8180073/pexels-photo-8180073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha"
   - "eletrodomésticos"
