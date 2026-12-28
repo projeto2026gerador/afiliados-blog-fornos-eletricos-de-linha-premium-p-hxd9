@@ -2,7 +2,7 @@
 title: "10 Recursos Indispensáveis que Todo Bom Fornos Elétricos de Linha Premium para Uso Diário manutenção Precisa Ter"
 description: "10 Recursos Indispensáveis que Todo Bom Fornos Elétricos de Linha Premium para Uso Diário manutenção Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/10-recursos-indispensaveis-que-todo-bom-fornos-eletricos-de-linha-premium-para-u.jpg"
+heroImage: "https://images.pexels.com/photos/5953578/pexels-photo-5953578.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "recursos"
   - "indispensaveis"

@@ -2,7 +2,7 @@
 title: "Quanto Custa Fornos Elétricos de Linha Premium para Uso Diário manutenção Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Fornos Elétricos de Linha Premium para Uso Diário manutenção Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-28"
-heroImage: "/images/quanto-custa-fornos-eletricos-de-linha-premium-para-uso-diario-manutencao-hoje-e.jpg"
+heroImage: "https://images.pexels.com/photos/6264428/pexels-photo-6264428.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos"
   - "linha premium"
