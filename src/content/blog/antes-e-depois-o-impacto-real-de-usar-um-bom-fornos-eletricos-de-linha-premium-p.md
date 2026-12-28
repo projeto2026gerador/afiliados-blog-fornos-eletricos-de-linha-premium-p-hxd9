@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções"
 pubDate: "2026-12-28"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-fornos-eletricos-de-linha-premium-p.jpg"
+heroImage: "https://images.pexels.com/photos/3850347/pexels-photo-3850347.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "cozinhar em casa"

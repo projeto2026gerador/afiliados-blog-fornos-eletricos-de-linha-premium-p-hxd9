@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções para Quem Tem Pressa"
 description: "Manual Descomplicado de Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções para Quem Tem Pressa"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-fornos-eletricos-de-linha-premium-para-uso-diario-proble.jpg"
+heroImage: "https://images.pexels.com/photos/35290668/pexels-photo-35290668.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico"
   - "Cozinha Inteligente"

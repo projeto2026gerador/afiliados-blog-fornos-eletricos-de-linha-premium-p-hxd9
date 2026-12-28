@@ -2,7 +2,7 @@
 title: "Alternativas a Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-fornos-eletricos-de-linha-premium-para-uso-diario-problemas-e-sol.jpg"
+heroImage: "https://images.pexels.com/photos/6968546/pexels-photo-6968546.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha"
   - "equipamentos"

@@ -2,7 +2,7 @@
 title: "Os 7 Melhores Modelos de Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções com Ótimo Custo-Benefício"
 description: "Os 7 Melhores Modelos de Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-7-melhores-modelos-de-fornos-eletricos-de-linha-premium-para-uso-diario-probl.jpg"
+heroImage: "https://images.pexels.com/photos/4030060/pexels-photo-4030060.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico"
   - "Cozinha"

@@ -2,7 +2,7 @@
 title: "Tendências de Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções em 2026: O Que Mudou nos Novos Modelos"
 description: "Descubra as últimas tendências em fornos elétricos de linha premium para uso diário e conheça os problemas comuns a evitar em 2026."
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-fornos-eletricos-de-linha-premium-para-uso-diario-problemas-e-solu.jpg"
+heroImage: "https://images.pexels.com/photos/7669752/pexels-photo-7669752.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha moderna"
   - "tecnologia culinária avançada"

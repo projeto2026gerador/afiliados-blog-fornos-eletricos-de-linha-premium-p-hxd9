@@ -2,7 +2,7 @@
 title: "Prós e Contras de Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções: A Verdade Sem Enrolação"
 description: "Prós e Contras de Fornos Elétricos de Linha Premium para Uso Diário problemas e soluções: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-fornos-eletricos-de-linha-premium-para-uso-diario-problemas-e-.jpg"
+heroImage: "https://images.pexels.com/photos/19991820/pexels-photo-19991820.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "cozinha gourmet"
