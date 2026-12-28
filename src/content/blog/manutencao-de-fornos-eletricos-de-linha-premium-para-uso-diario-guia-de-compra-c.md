@@ -2,7 +2,7 @@
 title: "Manutenção de Fornos Elétricos de Linha Premium para Uso Diário guia de compra: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Fornos Elétricos de Linha Premium para Uso Diário guia de compra: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-28"
-heroImage: "/images/manutencao-de-fornos-eletricos-de-linha-premium-para-uso-diario-guia-de-compra-c.jpg"
+heroImage: "https://images.pexels.com/photos/8180067/pexels-photo-8180067.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção de fornos elétricos"
   - "comprando forno elétrico"

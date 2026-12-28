@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Fornos Elétricos de Linha Premium para Uso Diário guia de compra Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Fornos Elétricos de Linha Premium para Uso Diário guia de compra Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-fornos-eletricos-de-linha-premium-para-uso-diario-guia-de-.jpg"
+heroImage: "https://images.pexels.com/photos/36967098/pexels-photo-36967098.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "linha premium"

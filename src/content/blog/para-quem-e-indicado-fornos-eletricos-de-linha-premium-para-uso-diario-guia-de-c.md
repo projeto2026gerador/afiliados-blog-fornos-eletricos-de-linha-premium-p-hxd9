@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Fornos Elétricos de Linha Premium para Uso Diário guia de compra? Descubra se Serve para Você"
 description: "Para Quem É Indicado Fornos Elétricos de Linha Premium para Uso Diário guia de compra? Descubra se Serve para Você"
 pubDate: "2026-12-28"
-heroImage: "/images/para-quem-e-indicado-fornos-eletricos-de-linha-premium-para-uso-diario-guia-de-c.jpg"
+heroImage: "https://images.pexels.com/photos/8290111/pexels-photo-8290111.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Forno Elétrico Premium"
   - "Cozinha Moderna"

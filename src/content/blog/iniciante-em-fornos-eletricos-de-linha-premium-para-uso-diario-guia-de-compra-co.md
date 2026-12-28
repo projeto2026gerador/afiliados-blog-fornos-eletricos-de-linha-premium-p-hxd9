@@ -2,7 +2,7 @@
 title: "Iniciante em Fornos Elétricos de Linha Premium para Uso Diário guia de compra? Comece por Este Roteiro Simples"
 description: "Iniciante em Fornos Elétricos de Linha Premium para Uso Diário guia de compra? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-fornos-eletricos-de-linha-premium-para-uso-diario-guia-de-compra-co.jpg"
+heroImage: "https://images.pexels.com/photos/29226707/pexels-photo-29226707.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos"
   - "cozinhar em casa"

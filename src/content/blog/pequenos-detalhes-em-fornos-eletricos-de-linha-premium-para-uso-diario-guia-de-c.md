@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Fornos Elétricos de Linha Premium para Uso Diário guia de compra Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Fornos Elétricos de Linha Premium para Uso Diário guia de compra Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-28"
-heroImage: "/images/pequenos-detalhes-em-fornos-eletricos-de-linha-premium-para-uso-diario-guia-de-c.jpg"
+heroImage: "https://images.pexels.com/photos/8180067/pexels-photo-8180067.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "forno elétrico"
   - "cozinha"
