@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 4 Destaques em Fornos Elétricos de Linha Premium para Uso Diário como escolher"
 description: "Ranking Atualizado: Top 4 Destaques em Fornos Elétricos de Linha Premium para Uso Diário como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-4-destaques-em-fornos-eletricos-de-linha-premium-para-uso.jpg"
+heroImage: "https://images.pexels.com/photos/8290111/pexels-photo-8290111.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos"
   - "produtos de linha branca"

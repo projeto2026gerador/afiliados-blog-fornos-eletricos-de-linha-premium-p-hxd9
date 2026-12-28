@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Fornos Elétricos de Linha Premium para Uso Diário como escolher Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Fornos Elétricos de Linha Premium para Uso Diário como escolher Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-fornos-eletricos-de-linha-premium-para-uso-diario-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/7669752/pexels-photo-7669752.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fornos elétricos"
   - "cozinha moderna"
